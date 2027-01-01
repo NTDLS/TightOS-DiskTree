@@ -11,6 +11,9 @@ files:
   - from: ..\FileSystem\Documentation\Guide\DiskTree.md
     to: \Documentation\Guide
 
+# What the last page of the setup offers to start.
+run_after: DiskTree.bxe
+
 shortcuts:
   task_menu:
     - { name: DiskTree, application: DiskTree.bxe, menu: Tools }
