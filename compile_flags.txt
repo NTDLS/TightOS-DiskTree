@@ -1,0 +1,3 @@
+-ISource
+-I../TightOS-System/Source
+-I../TightOS-System/Source/Common/Application

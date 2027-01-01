@@ -1,0 +1,7 @@
+version:
+  number: 1.0.0
+  name: "DiskTree"
+  publisher: "NetworkDLS"
+  description: "Shows what takes the space of a disk."
+  url: "https://github.com/NTDLS/TightOS-DiskTree"
+icon: [Icons/DiskTree_16.png, Icons/DiskTree_32.png]

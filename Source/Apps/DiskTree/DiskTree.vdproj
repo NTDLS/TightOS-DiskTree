@@ -1,0 +1,10 @@
+{
+  "name": "DiskTree",
+  "system": true,
+  "compiler": { "standard": "gnu++98", "warnings": false },
+  "linker": { "libraries": ["Forms", "Imaging", "Fonts", "Text", "Associations", "FileTools", "Trash"] },
+  "configurations": [
+    { "name": "Debug", "output": "../../../Obj/Debug/FileSystem/Apps/DiskTree/DiskTree.bxe", "optimize": "none", "debug": true },
+    { "name": "Release", "output": "../../../FileSystem/Apps/DiskTree/DiskTree.bxe", "optimize": "speed", "debug": false }
+  ]
+}

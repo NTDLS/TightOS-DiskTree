@@ -1,0 +1,108 @@
+Text: DiskTree
+ClientSize: [900, 600]
+MinimumSize: [520, 360]
+Controls:
+  Status:
+    Type: StatusBar
+    Text: Choose a disk or a directory, and click Scan.
+    Panels:
+      CountPanel:
+        Width: 300
+  PathLabel:
+    Type: Label
+    Location: [8, 10]
+    Size: [40, 20]
+    Text: "Scan:"
+    AutoSize: false
+  PathBox:
+    Type: ComboBox
+    Location: [52, 7]
+    Size: [260, 24]
+    Editable: true
+  BrowseButton:
+    Type: Button
+    Location: [318, 7]
+    Size: [32, 24]
+    Text: "..."
+    Click: OnBrowse
+  ScanButton:
+    Type: Button
+    Location: [358, 6]
+    Size: [80, 26]
+    Text: Scan
+    Click: OnScan
+  InfoLabel:
+    Type: Label
+    Location: [450, 10]
+    Size: [440, 20]
+    AutoSize: false
+  Views:
+    Type: TabStrip
+    Location: [0, 38]
+    Size: [900, 24]
+    Items: [Tree View, File View]
+    SelectedIndexChanged: OnViewChanged
+  Tree:
+    Type: GridList
+    Location: [0, 62]
+    Size: [600, 260]
+    Include: GridList.h
+  Largest:
+    Type: GridList
+    Location: [0, 62]
+    Size: [600, 260]
+    Include: GridList.h
+    Visible: false
+  Types:
+    Type: GridList
+    Location: [604, 62]
+    Size: [296, 260]
+    Include: GridList.h
+  TypesBar:
+    Type: Splitter
+    Location: [600, 62]
+    Size: [4, 260]
+    Moved: OnSplitterMoved
+  MapBar:
+    Type: Splitter
+    Vertical: false
+    Location: [0, 322]
+    Size: [900, 4]
+    Moved: OnSplitterMoved
+  Map:
+    Type: TreeMap
+    Location: [0, 326]
+    Size: [900, 252]
+    Include: TreeMap.h
+  RowMenu:
+    Type: ContextMenu
+    Opening: OnMenuOpening
+    Items:
+      OpenItem:
+        Text: "&Open"
+        Click: OnRowCommand
+      ShowItem:
+        Text: "Show in &Explore"
+        Click: OnRowCommand
+      CmdItem:
+        Text: "Open &Cmd here"
+        Click: OnRowCommand
+      CopyPathItem:
+        Text: "Copy &path"
+        Shortcut: Ctrl+C
+        Click: OnRowCommand
+      Separator1:
+        Type: Separator
+      ScanHereItem:
+        Text: "&Scan only this"
+        Click: OnRowCommand
+      Separator2:
+        Type: Separator
+      TrashItem:
+        Text: "Move to &recycle bin"
+        Shortcut: Del
+        Click: OnRowCommand
+      DeleteItem:
+        Text: "&Delete permanently"
+        Shortcut: Shift+Del
+        Click: OnRowCommand

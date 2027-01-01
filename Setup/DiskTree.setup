@@ -1,0 +1,21 @@
+# DiskTree, which shows what takes the space of a disk. Build.bat makes it.
+name: DiskTree
+version: 1.0.0
+publisher: NTDLS
+website: https://github.com/NTDLS/TightOS-DiskTree
+requires: 1.2
+icon: [..\Source\Apps\DiskTree\Source\Icons\DiskTree_16.png, ..\Source\Apps\DiskTree\Source\Icons\DiskTree_32.png]
+
+files:
+  - from: ..\FileSystem\Apps\DiskTree\DiskTree.bxe
+  - from: ..\FileSystem\Documentation\Guide\DiskTree.md
+    to: \Documentation\Guide
+
+shortcuts:
+  task_menu:
+    - { name: DiskTree, application: DiskTree.bxe, menu: Tools }
+
+context_menu:
+  - { text: 'Scan with &DiskTree', application: DiskTree.bxe, for: [directory], arguments: '{files}' }
+
+path: true

@@ -1,0 +1,46 @@
+*.tlog
+*.o
+*.obj
+*.log
+*.opendb
+*.suo
+*.idb
+*.db
+*.pdb
+*.exe
+*.ilk
+*.lock
+
+*.BIN
+*.bxe
+*.BXL
+*.bxd
+
+# Made by the build, from Resources.yaml and the .form files.
+Resources.h
+Resources.cpp
+*Design.h
+*Design.cpp
+
+Emulators/HyperV/*.iso
+Emulators/HyperV/*.vhdx
+Emulators/HyperV/*.avhdx
+
+Emulators/VirtualBox/*
+!Emulators/VirtualBox/Run.bat
+
+*.iso
+
+*.img
+
+/Obj/
+
+# Projects of Visual Dev: what they build, and what it remembers for one person.
+/Source/**/Obj/
+/Source/**/Bin/
+*.vduser
+
+/Development/
+
+# Models, not objects of the compiler.
+!/FileSystem/Apps/ModelView/*.obj
